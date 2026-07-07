@@ -1,0 +1,6 @@
+@IFSCServices_HostAddress = http://localhost:5274
+
+GET {{IFSCServices_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
